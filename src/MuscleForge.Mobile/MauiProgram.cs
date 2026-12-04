@@ -14,7 +14,7 @@ public static class MauiProgram
 #if ANDROID
         Microsoft.Maui.Handlers.EntryHandler.Mapper.AppendToMapping("DialogInputStyle", (handler, view) =>
         {
-            if (view.AutomationId == "StyledDialogInput")
+            if (view.AutomationId is "StyledDialogInput" or "ExerciseSearchInput" or "WorkoutSetWeight" or "WorkoutSetReps")
                 handler.PlatformView.BackgroundTintList = Android.Content.Res.ColorStateList.ValueOf(Android.Graphics.Color.Transparent);
         });
 #endif
