@@ -17,9 +17,10 @@
     <PackageReference Include="Microsoft.Maui.Controls" />
   </ItemGroup>
   <ItemGroup>
-    <MauiIcon Include="Resources/AppIcon/appicon.svg" Color="#14171E" />
+    <MauiIcon Include="Resources/AppIcon/appicon.svg" ForegroundFile="Resources/AppIcon/muscle_forge_full_logo.png" ForegroundScale="0.8" Color="#000000" />
     <MauiSplashScreen Include="Resources/Splash/splash.svg" Color="#14171E" BaseSize="128,128" />
     <MauiFont Include="Resources/Fonts/*.ttf" />
+    <MauiAsset Include="Resources/Raw/*" LogicalName="%(Filename)%(Extension)" />
     <MauiAsset Include="Resources/Fonts/Manrope-OFL.txt" LogicalName="Manrope-OFL.txt" />
   </ItemGroup>
 </Project>
